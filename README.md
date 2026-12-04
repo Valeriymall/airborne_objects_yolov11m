@@ -36,7 +36,7 @@ The model was evaluated on a held-out test set.
 
 **Training label distribution**
 
-![Training labels](outputs/results/labels.png)
+![Training labels](outputs/results/labels.jpg)
 
 **Training results**
 
