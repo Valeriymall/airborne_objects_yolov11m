@@ -1,0 +1,14 @@
+model: yolo11s.pt
+data: data/processed/AOD4/data_25.yaml
+imgsz: 640
+epochs: 50
+batch: 32
+patience: 100     # no early stopping, same length as the full runs
+optimizer: SGD    # see the note below
+seed: 0
+deterministic: true
+workers: 10
+cache: ram
+amp: true
+force_amp: false
+name: subset25_yolo11s_e50

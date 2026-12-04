@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Dataset
+data/raw/
+data/processed/
+data/external/
+
+# Model checkpoints and training outputs
+outputs/models/
+outputs/api/*
+outputs/predictions/
+
+# Generated figures (optional: remove this if you want to publish them)
+# outputs/figures/
+
+# OS
+.DS_Store
+Thumbs.db

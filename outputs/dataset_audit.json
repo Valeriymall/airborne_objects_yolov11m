@@ -1,0 +1,44 @@
+{
+    "train": {
+        "images": 15761,
+        "labels": 15761,
+        "matched_pairs": 15761,
+        "empty_labels": 415,
+        "class_counts": {
+            "3": 5528,
+            "2": 5500,
+            "0": 5508,
+            "1": 5522
+        },
+        "bounding_boxes": 22058,
+        "median_box_area": 0.007361412048339844
+    },
+    "valid": {
+        "images": 4514,
+        "labels": 4514,
+        "matched_pairs": 4514,
+        "empty_labels": 125,
+        "class_counts": {
+            "0": 1625,
+            "2": 1602,
+            "3": 1585,
+            "1": 1557
+        },
+        "bounding_boxes": 6369,
+        "median_box_area": 0.0069200992584228516
+    },
+    "test": {
+        "images": 2241,
+        "labels": 2241,
+        "matched_pairs": 2241,
+        "empty_labels": 56,
+        "class_counts": {
+            "3": 787,
+            "2": 796,
+            "0": 767,
+            "1": 821
+        },
+        "bounding_boxes": 3171,
+        "median_box_area": 0.007678985595703125
+    }
+}

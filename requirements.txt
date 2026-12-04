@@ -1,0 +1,9 @@
+ultralytics
+fastapi
+uvicorn[standard]
+python-multipart
+gradio
+requests
+pillow
+opencv-python
+numpy

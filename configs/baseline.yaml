@@ -1,0 +1,13 @@
+model: yolo11m.pt
+data: data/processed/AOD4SeraphimUAVSMID/data.yaml
+imgsz: 640
+epochs: 50
+batch: 8
+patience: 15
+seed: 0
+deterministic: true
+workers: 4
+cache: false
+amp: true
+force_amp: false
+name: extendedver_yolo11m_640
